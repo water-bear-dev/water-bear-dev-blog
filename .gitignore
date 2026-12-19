@@ -40,3 +40,6 @@ public/config_processed/*
 stats.html
 .vscode
 .vercel
+
+# Content
+content/
